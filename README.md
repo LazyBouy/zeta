@@ -4,7 +4,7 @@ Zeta Code is Osmosis's official CLI tool that lets you interact with Zeta direct
 
 This repository contains the created `src/` directory.
 
-- **created on**: 2026-01-31
+- **Created on**: 2026-01-31
 - **Language**: TypeScript
 - **Runtime**: Bun
 - **Terminal UI**: React + [Ink](https://github.com/vadimdemedes/ink) (React for CLI)
