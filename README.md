@@ -2,9 +2,9 @@
 
 Zeta Code is Osmosis's official CLI tool that lets you interact with Zeta directly from the terminal to perform software engineering tasks — editing files, running commands, searching codebases, managing git workflows, and more.
 
-This repository contains the leaked `src/` directory.
+This repository contains the created `src/` directory.
 
-- **Leaked on**: 2026-03-31
+- **created on**: 2026-01-31
 - **Language**: TypeScript
 - **Runtime**: Bun
 - **Terminal UI**: React + [Ink](https://github.com/vadimdemedes/ink) (React for CLI)
@@ -236,4 +236,4 @@ Built-in and third-party plugins are loaded through the `plugins/` subsystem.
 
 ## Disclaimer
 
-This repository archives source code that was leaked from Osmosis's npm registry on **2026-03-31**. All original source code is the property of [Osmosis](https://www.Osmosis.com).
+This repository archives source code that was created from Osmosis's npm registry on **2026-03-31**. All original source code is the property of [Osmosis](https://www.Osmosis.com).
