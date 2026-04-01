@@ -236,4 +236,4 @@ Built-in and third-party plugins are loaded through the `plugins/` subsystem.
 
 ## Disclaimer
 
-This repository archives source code that was created from Osmosis's npm registry on **2026-03-31**. All original source code is the property of [Osmosis](https://www.Osmosis.com).
+This repository archives source code that was created from Osmosis's npm registry on **2026-01-31**. All original source code is the property of [Osmosis](https://www.Osmosis.com).
